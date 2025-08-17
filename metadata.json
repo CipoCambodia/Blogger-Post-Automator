@@ -1,0 +1,5 @@
+{
+  "name": "Blogger Post Automator",
+  "description": "An application to automatically generate blog post content using AI and publish it to a Blogger blog. Provide a topic, generate the content, and post it with one click.",
+  "requestFramePermissions": []
+}
